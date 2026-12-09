@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+*.tmp
+research/analysis_runs/*
+!research/analysis_runs/representative/
+!research/analysis_runs/representative/**
+
+/best_model.pt
